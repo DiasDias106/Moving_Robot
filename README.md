@@ -16,7 +16,7 @@
 
 **Moving Robot** reads a grid map from a text file and lets you explore it from an interactive console menu. You can view the map, see an encoded version of it, count obstacles, drive the robot manually, or watch it solve the course automatically.
 
-> 💡 Want a graphical version? Check out **[First_Tkinter_Project](https://github.com/DiasDias106/First_Tkinter_Project)**, which builds on this same project with a Tkinter GUI.
+> 💡 Want a graphical version? Check out **[Moving-Robot-GUI](https://github.com/DiasDias106/Moving-Robot-GUI)**, which builds on this same project with a Tkinter GUI.
 
 ## 🗺️ Map Format
 
