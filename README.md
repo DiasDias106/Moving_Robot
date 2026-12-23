@@ -50,18 +50,18 @@ If the robot runs into an obstacle you get a warning and can try again.
 ### Run
 ```bash
 git clone https://github.com/DiasDias106/Moving_Robot.git
-cd Moving_Robot/robot_in_moviment/project_robot
+cd Moving_Robot/robot_in_motion/project_robot
 python Robot_main.py
 ```
 
-> Run it from inside `project_robot/` so the script can find `mapa.txt`. Edit `mapa.txt` to create your own maps.
+> Run it from inside `project_robot/` so the script can find `map.txt`. Edit `map.txt` to create your own maps.
 
 ## 📁 Project Structure
 
 ```
-robot_in_moviment/project_robot/
+robot_in_motion/project_robot/
 ├── Robot_main.py   # Menu, map parsing, obstacle detection and robot movement
-└── mapa.txt        # Map file (10x10 grid)
+└── map.txt        # Map file (10x10 grid)
 ```
 
 ## 🧠 Concepts Practised
